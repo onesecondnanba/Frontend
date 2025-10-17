@@ -1,0 +1,13 @@
+{
+  "name": "your-project-name",
+  "version": "1.0.0",
+  "scripts": {
+    "test": "karma start"
+  },
+  "devDependencies": {
+    "jasmine-core": "^3.10.0",
+    "karma": "^6.3.4",
+    "karma-jasmine": "^1.1.0",
+    "karma-chrome-launcher": "^3.1.0"
+  }
+}

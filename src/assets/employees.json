@@ -1,0 +1,92 @@
+[
+  {
+    "_id": "EMP001",
+    "empno": "1001",
+    "empname": "Arjun Mehta",
+    "jobrole": "Software Engineer",
+    "salary": "65000",
+    "email": "arjun.mehta@example.com",
+    "phone": "9876543210"
+  },
+  {
+    "_id": "EMP002",
+    "empno": "1002",
+    "empname": "Priya Sharma",
+    "jobrole": "UI Developer",
+    "salary": "58000",
+    "email": "priya.sharma@example.com",
+    "phone": "9823456789"
+  },
+  {
+    "_id": "EMP003",
+    "empno": "1003",
+    "empname": "Rohit Kumar",
+    "jobrole": "QA Engineer",
+    "salary": "52000",
+    "email": "rohit.kumar@example.com",
+    "phone": "9898989898"
+  },
+  {
+    "_id": "EMP004",
+    "empno": "1004",
+    "empname": "Sneha Iyer",
+    "jobrole": "HR Executive",
+    "salary": "48000",
+    "email": "sneha.iyer@example.com",
+    "phone": "9811122233"
+  },
+  {
+    "_id": "EMP005",
+    "empno": "1005",
+    "empname": "Vikram Singh",
+    "jobrole": "Backend Developer",
+    "salary": "70000",
+    "email": "vikram.singh@example.com",
+    "phone": "9876501234"
+  },
+  {
+    "_id": "EMP006",
+    "empno": "1006",
+    "empname": "Divya Patel",
+    "jobrole": "Project Manager",
+    "salary": "85000",
+    "email": "divya.patel@example.com",
+    "phone": "9123456780"
+  },
+  {
+    "_id": "EMP007",
+    "empno": "1007",
+    "empname": "Amit Desai",
+    "jobrole": "Data Analyst",
+    "salary": "60000",
+    "email": "amit.desai@example.com",
+    "phone": "9988776655"
+  },
+  {
+    "_id": "EMP008",
+    "empno": "1008",
+    "empname": "Neha Reddy",
+    "jobrole": "Frontend Developer",
+    "salary": "59000",
+    "email": "neha.reddy@example.com",
+    "phone": "9765432109"
+  },
+  {
+    "_id": "EMP009",
+    "empno": "1009",
+    "empname": "Sanjay Verma",
+    "jobrole": "DevOps Engineer",
+    "salary": "75000",
+    "email": "sanjay.verma@example.com",
+    "phone": "9845098450"
+  },
+  {
+    "_id": "EMP010",
+    "empno": "1010",
+    "empname": "Kavita Nair",
+    "jobrole": "Business Analyst",
+    "salary": "62000",
+    "email": "kavita.nair@example.com",
+    "phone": "9789098790"
+  }
+]
